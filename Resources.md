@@ -1,0 +1,6 @@
+1. [Google: Getting Started with Chrome Extensions](https://developer.chrome.com/extensions/getstarted)
+2. [Google: Chrome Extension Overview](https://developer.chrome.com/extensions/overview)
+3. [Google: Debugging Chrome Extensions](https://developer.chrome.com/extensions/tut_debugging)
+4. [Google: Chrome Extensions API Index](https://developer.chrome.com/extensions/api_index)
+5. [Google: Developer's Guide](https://developer.chrome.com/extensions/devguide)
+6. [Sitepoint: Chrome Extension Tutorial](http://www.sitepoint.com/create-chrome-extension-10-minutes-flat/)
